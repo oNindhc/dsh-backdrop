@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Page background image",
+    "description": "Pick a local image in Settings → General and paint it behind the whole page. The image stays in this browser and is never uploaded.",
+    "detail": "docs/DETAIL.md"
+  }
+}
